@@ -36,7 +36,7 @@
         "@vitest/coverage-v8": "5.1.2",
         "@vitest/ui": "5.1.2",
         "eslint": "10.17.0",
-        "eslint-config-prettier": "10.1.8",
+        "eslint-config-prettier": "10.2.0",
         "happy-dom": "21.0.4",
         "svelte": "5.59.2",
         "typescript": "6.0.3",
